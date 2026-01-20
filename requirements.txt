@@ -1,7 +1,7 @@
-streamlit
-opencv-python-headless
-numpy
-Pillow
-streamlit-webrtc
+streamlit==1.31.0
+opencv-python-headless==4.9.0.80
 mediapipe==0.10.9
-protobuf==3.20.3
+Pillow==10.2.0
+numpy==1.26.3
+streamlit-webrtc==0.47.1
+av==11.0.0
