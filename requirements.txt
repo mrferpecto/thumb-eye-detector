@@ -3,4 +3,5 @@ opencv-python-headless
 numpy
 Pillow
 streamlit-webrtc
-mediapipe
+mediapipe==0.10.9
+protobuf==3.20.3
