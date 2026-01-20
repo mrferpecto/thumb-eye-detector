@@ -3,4 +3,4 @@ opencv-contrib-python-headless
 numpy
 Pillow
 streamlit-webrtc
-mediapipe
+mediapipe==0.10.14
